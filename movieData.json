@@ -1,0 +1,25 @@
+{
+    "name": "Avengers",
+    "releaseDate" : "2011-2-20",
+    "producer": "John Wick",
+    "actorsName": ["Iron Man" ,  "Captain America", "Thor"],
+    "parts" : [
+        {
+            "name": "Avengers 2: Age of Ultron",
+            "releaseDate" : "2015-8-10" 
+        },
+        {
+            "name": "Avengers 3: Infinity War",
+            "releaseDate" : "2018-10-20"
+        }, 
+        {
+            "name": "Avengers 4: End Game",
+            "releaseDate" : "2022-5-14",
+            "actors": ["Ali", "Sara"]
+        },
+        {
+            "name": "Avengers 5: Dooms Day",
+            "releaseDate" : "2026-12-18"
+        }
+    ] 
+}
